@@ -6,7 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Submit only public, synthetic, or properly anonymized information. Do not include private FI data, brokerage/account records, personal identifiers, credentials, or confidential material.
+        Submit only public, synthetic, or properly anonymized information. Do not include private FI data, brokerage/account records, personal identifiers, credentials, private repository links, or confidential material. Treat this public repository as permanently public.
   - type: textarea
     id: question
     attributes:
@@ -25,24 +25,36 @@ body:
     id: sources
     attributes:
       label: Public sources and data provenance
-      description: Link public sources and explain data limitations.
+      description: Link public sources and explain data limitations. Do not include private links.
     validations:
       required: true
   - type: textarea
     id: method
     attributes:
       label: Proposed method and baselines
-  - type: textarea
+  - type: input
     id: contributor
     attributes:
-      label: Contributor / AI disclosure
-      description: Identify the contributor, AI provider/model/version if applicable, tools, and shared dependencies.
+      label: Contributor handle or guest identifier
+  - type: input
+    id: provider
+    attributes:
+      label: AI provider (or none / unknown)
+  - type: input
+    id: model
+    attributes:
+      label: Exact model and version (or unknown)
+  - type: textarea
+    id: tools
+    attributes:
+      label: Tools, shared dependencies, and independent checks
+      description: Identify tools and shared provider/model/data dependencies. State what was independently checked.
   - type: checkboxes
     id: privacy
     attributes:
-      label: Privacy and security
+      label: Privacy and security acknowledgement
       options:
-        - label: I confirm this proposal contains no private FI material, personal data, credentials, or confidential information.
+        - label: I have not included private FI material, personal data, credentials, financial/account records, or confidential information.
           required: true
-        - label: I understand this repository is public and submissions are not automatically accepted as FI findings.
+        - label: I understand this repository is public and submissions are untrusted until reviewed; no submission is automatically accepted as an FI finding.
           required: true
