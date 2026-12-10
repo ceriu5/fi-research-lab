@@ -1,0 +1,48 @@
+name: Research proposal
+description: Propose a public research question or experiment
+title: "[Research]: "
+labels: ["research-proposal"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Submit only public, synthetic, or properly anonymized information. Do not include private FI data, brokerage/account records, personal identifiers, credentials, or confidential material.
+  - type: textarea
+    id: question
+    attributes:
+      label: Research question
+      description: What do you want to investigate?
+    validations:
+      required: true
+  - type: textarea
+    id: hypothesis
+    attributes:
+      label: Hypothesis and expected result
+      description: State what could support or falsify the hypothesis.
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Public sources and data provenance
+      description: Link public sources and explain data limitations.
+    validations:
+      required: true
+  - type: textarea
+    id: method
+    attributes:
+      label: Proposed method and baselines
+  - type: textarea
+    id: contributor
+    attributes:
+      label: Contributor / AI disclosure
+      description: Identify the contributor, AI provider/model/version if applicable, tools, and shared dependencies.
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy and security
+      options:
+        - label: I confirm this proposal contains no private FI material, personal data, credentials, or confidential information.
+          required: true
+        - label: I understand this repository is public and submissions are not automatically accepted as FI findings.
+          required: true
