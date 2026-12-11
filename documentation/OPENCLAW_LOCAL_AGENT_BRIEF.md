@@ -42,7 +42,7 @@ The public agent must never open, clone, search, mount, index, or access the pri
 The owner explicitly authorizes a separate, local OpenClaw FI agent to work with the private FI workspace:
 
 ```text
-ceriu5/financial-intelligence-log
+[private FI repository — identify locally, not in this public document]
 ```
 
 This private agent may read and edit the private FI workbook and related private repository files for bookkeeping, reconciliation, analysis, and report preparation. It may use the owner's locally available brokerage CSV exports when the owner places them in the designated private FI working area. This authorization is limited to the private FI agent and the private FI workspace; it does not authorize copying any private content into `fi-research-lab`, public issues/PRs, public agent memory, public model prompts, or third-party services.
