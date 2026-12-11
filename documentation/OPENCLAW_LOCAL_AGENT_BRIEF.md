@@ -23,25 +23,39 @@ The owner wants to continue directing and reviewing work from ChatGPT conversati
 
 Do not add another coding agent, cloud service, paid API, or subscription unless the owner specifically approves it. Do not consume paid Codex quota for routine work.
 
-## 3. Repository boundary and privacy — mandatory
+## 3. Two workspaces, two access boundaries — mandatory
 
-This agent's only project workspace is the public repository:
+There are two distinct workstreams. Do not combine their workspaces, credentials, or publication paths.
+
+### A. Public research agent
+
+Its only project workspace is:
 
 ```text
 ceriu5/fi-research-lab
 ```
 
-The private repository below is explicitly out of scope and must never be opened, cloned, searched, mounted, indexed, or accessed:
+The public agent must never open, clone, search, mount, index, or access the private FI repository or private FI files. It must never receive brokerage/account exports, balances, statements, board materials, private correspondence, credentials, or the private workbook. Public research may inform FI only after the owner independently reviews it and deliberately transfers a sanitized conclusion.
+
+### B. Private FI bookkeeping/research agent
+
+The owner explicitly authorizes a separate, local OpenClaw FI agent to work with the private FI workspace:
 
 ```text
 ceriu5/financial-intelligence-log
 ```
 
-Never access or copy private FI bookkeeping, brokerage/account exports, balances, statements, board materials, personal records, private correspondence, or credentials into this public workspace.
+This private agent may read and edit the private FI workbook and related private repository files for bookkeeping, reconciliation, analysis, and report preparation. It may use the owner's locally available brokerage CSV exports when the owner places them in the designated private FI working area. This authorization is limited to the private FI agent and the private FI workspace; it does not authorize copying any private content into `fi-research-lab`, public issues/PRs, public agent memory, public model prompts, or third-party services.
 
-Do not inspect the owner's home directory to discover other projects. Do not read `~/.config/gh`, GitHub tokens, SSH keys, browser profiles, password stores, or other credential stores. Do not pass host GitHub credentials into an agent container.
+Keep the private workbook and all account data local/private. Do not send private records to cloud models or external services. Use the local Ollama model for private FI work unless the owner separately approves a specific external data transfer. Do not create an automatic public-to-private or private-to-public synchronization path.
 
-A workspace path by itself is not a security boundary. Before granting terminal or file tools, verify an actual sandbox boundary. Prefer a rootless Podman container with only the public repository mounted. Do not mount the home directory, credential directories, private repositories, or broad host paths. If a working sandbox cannot be verified, remain in read-only/manual mode and ask the owner before proceeding.
+### Credential and privilege boundaries
+
+Do not inspect or disclose `~/.config/gh`, tokens, SSH keys, browser profiles, password stores, or other credential stores. Do not copy host credentials into a container or model prompt. Keep GitHub authentication separate from the agent's file access; the owner can perform authenticated pushes/PR actions from the host when needed.
+
+The fact that the owner has `sudo` on Fedora does **not** mean OpenClaw already runs as root or has been granted root access. Do not run OpenClaw as root, grant it standing sudo, or use sudo to bypass file permissions. Configure the private FI agent to run as the normal owner account and grant access only to the specific private FI directory/repository and workbook. If additional permissions are required, show the exact command and reason and ask before changing them.
+
+A workspace path by itself is not a security boundary. Verify the effective filesystem/tool permissions and sandbox behavior. The public agent should have only the public repository mounted. The private FI agent should have only the private FI working directory and required local input/output directories mounted. Never mount the whole home directory, credential directories, or unrelated projects. If these boundaries cannot be verified, stop and ask the owner.
 
 ## 4. Autonomy and approval rules
 
@@ -118,6 +132,65 @@ If any step requires broader access, credentials, billing, identity verification
 - Existing OpenClaw `main` agent used the default workspace `~/.openclaw/workspace`; preserve it.
 - Two existing draft PRs (#3 and #4) were previously identified as open and unmerged. Inspect current status before making recommendations; do not merge them.
 
+
+## 10. FI operating plan — private workbook first
+
+The private FI workflow is a separate local workstream. Its purpose is dependable bookkeeping and reconciliation, not a sophisticated script-driven accounting system.
+
+### Source of truth and division of labor
+
+- **Excel workbook:** the working center of FI bookkeeping. The owner should be able to open it, see what happened, enter transactions, and reconcile the account without running code.
+- **Private GitHub repository:** preserve the workbook, dated source exports where appropriate, formulas, documentation, change history, and report templates. Do not let scripts become the only place where the books make sense.
+- **OpenClaw FI agent:** assist with importing and classifying brokerage CSV rows, checking formulas, reconciling balances, identifying missing/duplicate entries, and preparing reports. Show changes and exceptions clearly.
+- **Owner:** confirms classifications, resolves discrepancies, and approves consequential accounting judgments and publication.
+
+### Workbook structure — keep it maintainable
+
+Start from the owner's existing `Li.xlsx` workbook and improve it incrementally. Do not replace it with a new database or elaborate multi-script pipeline.
+
+The workbook should clearly separate:
+1. **Transactions / activity ledger:** one row per actual cash or security activity, with date, activity type, symbol/description, quantity, price/amount, fees, source, and notes. Preserve source CSV references.
+2. **Positions snapshot:** dated holdings and quantities, clearly distinguished from transaction history and estimates.
+3. **Cash and reconciliation:** broker cash/buying-power snapshots recorded with dates and source labels; reconcile them against the ledger rather than treating every displayed broker figure as book equity.
+4. **Funding:** owner contributions/opening equity recorded as capital funding, never mislabeled as trading income.
+5. **Income and expenses:** option premium receipts, dividends actually received on current holdings, fees, and other realized cash activity kept distinct. Do not count planned/unfilled option premiums or projected dividends as realized income.
+6. **Summary / board view:** current book equity, cash, holdings, realized receipts, fees, and reconciliation status with definitions visible.
+
+Use straightforward Excel formulas, tables, filters, validation, and clear formatting. Avoid fragile macros and hidden calculation chains. Every imported batch should be traceable to its source file and import date.
+
+### Accounting rules already established by the owner
+
+- Do not treat the broker's displayed account valuation as FI book equity. Show it separately as a broker-reported comparison only when useful.
+- Distinguish cash, positions, buying power, collateral, and book equity; never substitute one for another.
+- ACH deposits and other owner funding are capital contributions/opening equity, not income or investment performance.
+- Count option premiums only when actually received/posted; distinguish gross premium, fees, and net receipts.
+- Count dividends only when received on current holdings. Do not include planned puts or hypothetical future dividends.
+- Keep realized receipts and unrealized position changes distinct. Explain the basis for every KPI and avoid opaque annualization metrics.
+- Retain the owner's current working assumptions only when clearly labeled as assumptions; do not silently convert estimates into ledger facts.
+- Reconcile imported brokerage activity to the workbook and report unmatched, duplicated, ambiguous, or missing rows instead of guessing.
+
+### CSV import and reconciliation workflow
+
+1. Preserve the original brokerage CSV unchanged in the private working area.
+2. Inspect headers and sample rows; map brokerage activity types to the workbook's categories.
+3. Preview the proposed imported rows and any transformations before writing.
+4. Detect duplicate imports using stable source identifiers where available; otherwise flag possible duplicates for review.
+5. Append confirmed activity without overwriting prior history.
+6. Reconcile dates, cash movements, option activity, stock activity, dividends, fees, and ending cash against the source export and dated account snapshot.
+7. Produce an exceptions list and a concise reconciliation summary.
+8. Save a dated workbook revision and preserve the original source file. Never claim a reconciliation is complete while exceptions remain unresolved.
+
+### Reporting
+
+Prepare weekly/monthly/quarterly/annual FI summaries from the workbook. Reports should be board-facing and accounting-focused: show the measurement date, definitions, source coverage, current book equity, cash/positions, realized receipts, fees, funding, and unresolved reconciliation items. Do not use the broker's displayed valuation as FI valuation. Do not imply that a report is audited.
+
+### GitHub handling
+
+The private FI agent may work on the private repository and its workbook. It must not push to the public `fi-research-lab` repository or expose private file names, balances, transactions, or derived account details there. Use topic branches and reviewable diffs for changes to private documentation or formulas. Keep the workbook easy to download/open and make sure a visible test artifact exists before moving anything into a final/finished location.
+
+No scheduled imports, background reconciliation, auto-commit, auto-push, auto-merge, or unattended brokerage access is authorized. Run imports only when the owner requests them and show the proposed result before committing material changes.
+
+
 ## 9. Definition of success
 
 A successful first version is intentionally modest:
@@ -127,5 +200,5 @@ A successful first version is intentionally modest:
 - The agent can read the public research workspace within a verified sandbox.
 - Research notes and proposed changes are reproducible and reviewable.
 - The owner can inspect every change and decide what gets committed, pushed, or merged.
-- The private FI ledger and credentials remain inaccessible.
+- The public research agent cannot access private FI. The separate local FI agent can access only the owner-authorized private FI workspace; credentials remain protected.
 - No background automation, paid API, identity verification, or unnecessary infrastructure is required.
