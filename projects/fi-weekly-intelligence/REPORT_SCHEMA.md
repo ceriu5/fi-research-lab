@@ -48,6 +48,29 @@ Only include tickers in the approved research watchlist or holdings list supplie
 - Source title, publisher, publication date, retrieval timestamp, and URL.
 - Compare against the prior week's thesis and analyst snapshot.
 
+### TipRanks / Smry article review record
+
+For each TipRanks article URL submitted to Smry, record:
+
+| Field | Requirement |
+|---|---|
+| Original article URL | Exact TipRanks URL |
+| Article title/publisher | As returned or independently verified |
+| Publication date | Date shown by publisher; otherwise Unavailable |
+| Smry attempt | Submitted / returned output / partial / error / not tested |
+| Smry retrieval timestamp | UTC timestamp of the attempt |
+| Output coverage | Full-looking article / summary only / partial / unclear; never infer completeness |
+| Analysts and firms | Names exactly as attributed in the source |
+| Rating/action | Upgrade, downgrade, reiteration, initiation, or other reported action |
+| Price target | Explicit value, currency, prior target, new target, and direction when present |
+| Consensus / Smart Score | Only if explicitly shown, with observation date |
+| Thesis and catalysts | Concise paraphrase, clearly attributed |
+| Risks / counterarguments | Concise paraphrase, clearly attributed |
+| Verification | Independent source URLs for material facts and numbers |
+| FI interpretation | Separate assessment; never present it as the analyst's statement |
+
+Smry is the URL-in/readable-output step. The research pipeline should first test the ordinary link-submission workflow and capture its actual result. Do not assume an API or undocumented endpoint exists. Do not treat a Smry summary as proof that the complete publisher article was retrieved. A failed or partial attempt must remain visible in the record.
+
 ### Analyst and valuation fields
 
 | Field | Requirement |
@@ -60,7 +83,7 @@ Only include tickers in the approved research watchlist or holdings list supplie
 | Dividend | Yield, amount, frequency, next ex-date/pay date from a dated source |
 | Options | Expiration, strike, bid/ask or midpoint, IV, volume, open interest, timestamp and source |
 
-Never treat an analyst target as intrinsic value. Never substitute a model estimate for Morningstar fair value. Mark missing or inaccessible fields as `Unavailable`.
+Never treat an analyst target as intrinsic value. Never substitute a model estimate for Morningstar fair value. Mark missing or inaccessible fields as Unavailable.
 
 ## 5. Options opportunity review
 
@@ -102,6 +125,7 @@ Store concise structured metadata for each item:
 - Headline/title and publisher.
 - Original URL.
 - Publication timestamp and retrieval timestamp (UTC).
+- For Smry-assisted articles: Smry attempt status, output-coverage assessment, and verification links.
 - Short original summary and analyst interpretation as separate fields.
 - Source type and reliability notes.
 - Prior-week comparison / thesis-change flag.
@@ -110,4 +134,4 @@ Keep a cumulative archive; deduplicate by canonical URL and stable event identit
 
 ## 9. Methodology and limitations
 
-Disclose missing data, stale quotes, delayed feeds, source disagreements, survivorship/selection bias, and any AI assistance. Do not claim that a source was checked when it was not. Every generated report remains a research draft until owner review.
+Disclose missing data, stale quotes, delayed feeds, source disagreements, retrieval failures, partial article output, survivorship/selection bias, and any AI assistance. Do not claim that a source was checked when it was not. Every generated report remains a research draft until owner review.
