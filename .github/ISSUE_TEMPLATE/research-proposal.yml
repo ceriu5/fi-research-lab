@@ -1,0 +1,60 @@
+name: Research proposal
+description: Propose a public research question or experiment
+title: "[Research]: "
+labels: ["research-proposal"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Submit only public, synthetic, or properly anonymized information. Do not include private FI data, brokerage/account records, personal identifiers, credentials, private repository links, or confidential material. Treat this public repository as permanently public.
+  - type: textarea
+    id: question
+    attributes:
+      label: Research question
+      description: What do you want to investigate?
+    validations:
+      required: true
+  - type: textarea
+    id: hypothesis
+    attributes:
+      label: Hypothesis and expected result
+      description: State what could support or falsify the hypothesis.
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Public sources and data provenance
+      description: Link public sources and explain data limitations. Do not include private links.
+    validations:
+      required: true
+  - type: textarea
+    id: method
+    attributes:
+      label: Proposed method and baselines
+  - type: input
+    id: contributor
+    attributes:
+      label: Contributor handle or guest identifier
+  - type: input
+    id: provider
+    attributes:
+      label: AI provider (or none / unknown)
+  - type: input
+    id: model
+    attributes:
+      label: Exact model and version (or unknown)
+  - type: textarea
+    id: tools
+    attributes:
+      label: Tools, shared dependencies, and independent checks
+      description: Identify tools and shared provider/model/data dependencies. State what was independently checked.
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy and security acknowledgement
+      options:
+        - label: I have not included private FI material, personal data, credentials, financial/account records, or confidential information.
+          required: true
+        - label: I understand this repository is public and submissions are untrusted until reviewed; no submission is automatically accepted as an FI finding.
+          required: true
