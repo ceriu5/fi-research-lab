@@ -4,7 +4,7 @@ A public, research-only project for preparing a weekly market-intelligence packe
 
 ## Boundary
 
-This project is separate from the private `ceriu5/financial-intelligence-log` repository.
+This project is separate from the private ceriu5/financial-intelligence-log repository.
 
 - Do not place brokerage exports, GnuCash books, account balances, holdings, transaction records, private board reports, credentials, or other confidential FI material here.
 - Do not create credentials, automation, or access paths to the private FI repository or brokerage accounts.
@@ -22,12 +22,27 @@ The intended weekly research packet covers:
 5. Forward scenarios: clearly labeled hypothetical 30-day scenarios with assumptions; never mix projected premiums with actual receipts.
 6. Source register and change log: publication date, retrieval timestamp, source URL, affected tickers/indicators, and what changed versus the prior week.
 
+## TipRanks + Smry article workflow
+
+Smry is an intentional article-reading and summarization stage in the FI research workflow, not merely an incidental optional tool.
+
+1. Collect relevant TipRanks article URLs for approved holdings/watchlist research and material market themes.
+2. Submit each article URL to Smry using its supported URL-input workflow.
+3. Capture the readable output Smry returns when available. Treat this as a retrieval aid; do not assume every URL will resolve or that every returned page contains the complete article.
+4. Extract concise structured research: company/ticker, analyst or firm, rating/action, price target and direction, Smart Score or consensus data if explicitly present, thesis/catalysts, risks, publication date, and source links.
+5. Compare repeated or conflicting analyst views across articles and weeks. Separate what the article reports from FI's interpretation.
+6. Verify decision-relevant numbers and claims against original publisher pages, TipRanks pages where available, company filings/releases, and other independent sources.
+7. Record the original TipRanks URL, Smry retrieval status, retrieval timestamp, article publication date, and any verification links. If Smry returns an error, partial output, or no content, record that limitation rather than inventing missing details.
+
+The pipeline should test Smry's practical URL-in/output workflow before designing a deeper integration. Do not assume a public API, stable endpoint, or automation permission without confirming it from Smry's current documentation and actual behavior. Do not automate login, defeat authentication, or circumvent technical access controls. The aim is to use the ordinary Smry link-submission workflow and accurately report what it returns.
+
 ## Source discipline
 
 - Prefer primary sources for company filings, earnings releases, Fed communications, economic releases, and dividend declarations.
 - TipRanks and Morningstar values must include the exact source, observation/retrieval date, and the metric's definition where available.
-- Smry.ai may be used as a reading and summarization aid for content it can legitimately retrieve or that the user supplies. It is not treated as a way to defeat access controls. Link to the original publisher and do not republish protected article text.
-- If a metric cannot be verified, mark it `Unavailable`; do not estimate it or silently substitute another metric.
+- Preserve the original publisher link when Smry is used. Smry output is a research aid, not an independent source or substitute for verification.
+- Do not republish full protected article text. Store concise original summaries, structured facts, and attributed analysis.
+- If a metric cannot be verified, mark it Unavailable; do not estimate it or silently substitute another metric.
 - Distinguish facts, source-reported opinions, FI interpretations, and scenario assumptions.
 
 ## Status
