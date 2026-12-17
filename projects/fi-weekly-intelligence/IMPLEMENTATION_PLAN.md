@@ -5,14 +5,18 @@
 - Establish the report sections, source standards, and archive fields.
 - Establish the privacy boundary: public research only; no private FI data or repository access.
 - Define the owner review gate.
+- Make the TipRanks-to-Smry URL-submission workflow an explicit research step, with retrieval-status and attribution fields.
 
-## Phase 2 — Public-data research pipeline
+## Phase 2 — Public-data and article research pipeline
 
 - Add source adapters for public macro/economic releases, commodity and market quotes, company news/filings, and dividend calendars.
-- Add optional TipRanks/Morningstar fields only where the data is legitimately accessible and can be attributed with observation dates.
-- Treat Smry.ai as a reading/summarization aid for legitimately retrievable or user-provided content; preserve publisher links and avoid copying protected text.
+- Add optional TipRanks/Morningstar fields only where the data is available and can be attributed with observation dates.
+- Prototype the ordinary Smry workflow: submit a TipRanks article URL, capture the readable output it returns, and record success, partial output, or failure.
+- Confirm Smry's supported integration options before implementation. Do not assume an API, undocumented endpoint, or permission for automated submission; start with a human-assisted URL workflow if that is the supported route.
+- Parse Smry-returned article output into structured analyst actions, targets, consensus/Smart Score references, catalysts, risks, dates, and source URLs.
+- Verify material numbers and claims independently; keep article-reported claims separate from FI interpretation.
 - Normalize records into a dated, deduplicated weekly research archive.
-- Add tests for missing values, stale timestamps, duplicate stories, and source attribution.
+- Add tests for missing values, stale timestamps, duplicate stories, partial retrieval, retrieval errors, and source attribution.
 
 ## Phase 3 — GitHub Actions research draft
 
@@ -35,5 +39,7 @@
 - Analyst targets, fair value, market prices, and option quotes remain distinct metrics.
 - Projected premiums and dividends are labeled hypothetical and are not represented as actual receipts.
 - Macro commentary tests correlations and divergences without asserting unsupported causation.
-- News summaries link to the publisher and do not reproduce protected article text.
+- Smry-assisted articles retain the original TipRanks URL, Smry retrieval status/timestamp, and a coverage assessment.
+- Material analyst claims and figures are independently checked where possible; unavailable verification is disclosed.
+- News summaries link to the publisher and do not reproduce full protected article text.
 - A generated report is a draft, not an approved FI recommendation.
