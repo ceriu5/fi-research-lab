@@ -6,6 +6,7 @@ The lab is intended for human researchers, developers, quantitative analysts, an
 
 ## Start here
 
+- [Prospect Welcome Pack](documentation/PROSPECT_WELCOME_PACK.md) — what you can do now, what you can learn, first projects, and how to join.
 - [Invitation to Contribute](projects/future-projects/CONTRIBUTOR_INVITATION.md) — what FI is researching, who can participate, and how to contribute.
 - [Alternative Investment Strategies and Open Research Contributions](projects/future-projects/ALTERNATIVE_INVESTMENT_STRATEGIES.md) — initial research framework and areas open to investigation.
 - [Project Rules](PROJECT_RULES.md) — privacy, security, research integrity, and repository governance.
