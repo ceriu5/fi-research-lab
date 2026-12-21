@@ -1,47 +1,62 @@
 # FI Research Lab
 
-A public, reusable workspace for AI-assisted research, experiments, analysis tools, and reports.
+A public, collaborative research workspace supporting **Financial Intelligence (FI)**: the disciplined study of investment strategies, markets, companies, valuation, options, portfolio construction, and capital allocation.
 
-The first project is **astrology prediction research**. The lab is intentionally broader than astrology so that methods, tooling, and reporting practices can be reused across future research projects.
+The lab is intended for human researchers, developers, quantitative analysts, and AI research collaborators. It welcomes competing hypotheses and independent challenges. Its purpose is to test ideas—not to defend a predetermined strategy.
+
+## Start here
+
+- [Invitation to Contribute](projects/future-projects/CONTRIBUTOR_INVITATION.md) — what FI is researching, who can participate, and how to contribute.
+- [Alternative Investment Strategies and Open Research Contributions](projects/future-projects/ALTERNATIVE_INVESTMENT_STRATEGIES.md) — initial research framework and areas open to investigation.
+- [Project Rules](PROJECT_RULES.md) — privacy, security, research integrity, and repository governance.
+- [Review and Submission Workflow](documentation/REVIEW_WORKFLOW.md) — how to submit and how review works.
+
+## FI research framework
+
+The initial strategy under investigation is options-based premium harvesting, with cash-secured puts as a starting point. An indicative research hypothesis is whether recurring put-premium returns in the neighborhood of 1% per weekly cycle can be pursued with acceptable risk, liquidity, and capital efficiency.
+
+This is a hypothesis, not a promised return or fixed investment philosophy. Research should test strike and expiration selection, option liquidity, volatility, valuation, company quality, dividend considerations, assignment risk, covered-call opportunities, and portfolio-level exposure. Alternative strategies are explicitly welcome and may improve, replace, or disprove the initial approach.
+
+## Keep the evidence categories separate
+
+FI research uses three distinct categories:
+
+- **Research:** market data, company analysis, valuation, strategy hypotheses, and independent findings.
+- **Projections:** scenarios, estimates, backtests, paper trading, and modeled outcomes.
+- **Actuals:** verified transactions and realized results maintained separately through the private FI process.
+
+Do not present hypothetical premiums, modeled income, backtests, or paper trades as actual receipts or realized performance.
 
 ## Working principles
 
-- **Research first:** document questions, hypotheses, data, methods, baselines, results, and limitations.
-- **Evidence over assertion:** distinguish observations, interpretations, predictions, and conclusions.
+- **Research first:** state the question, hypothesis, data, methods, baseline, results, and limitations.
+- **Evidence over assertion:** distinguish observations, interpretations, projections, and conclusions.
 - **Reproducibility:** record data provenance, timestamps, software versions, parameters, and random seeds where applicable.
-- **Human review:** contributions are proposals until reviewed and explicitly accepted by the repository owner.
-- **Privacy by default:** use synthetic or anonymized examples. Never commit personal birth details, private records, brokerage/account exports, credentials, API keys, or confidential FI material.
+- **Fair comparison:** account for risk, drawdowns, costs, slippage, liquidity, capital usage, and taxes where relevant—not headline return alone.
+- **Human review:** contributions remain proposals until reviewed and explicitly accepted.
+- **Privacy by default:** never commit private FI records, brokerage/account exports, balances, positions, credentials, API keys, or confidential material.
 
 ## Repository layout
 
-- `projects/` — project-specific research and experiments.
+- `projects/` — research projects, strategy frameworks, and contributor resources.
 - `shared/` — reusable analysis utilities, data processing, and report templates.
 - `documentation/` — integration and review procedures.
 - `tests/` — automated checks.
 
 ## Contribution workflow
 
-1. Create a branch for a specific change.
-2. Add the work with a clear description and supporting evidence.
-3. Open a pull request (PR) against `main`.
-4. The repository owner reviews the methods, evidence, privacy, and code.
-5. Only the owner decides whether to merge or adopt a result.
+1. Create a topic branch for a focused contribution.
+2. Explain the research question, data, methods, assumptions, and limitations.
+3. Run relevant checks and inspect the complete diff.
+4. Open a pull request against `main`.
+5. Participate in review; do not merge your own work.
 
-Do not push directly to `main`. Do not merge your own PR unless the owner has explicitly authorized that process.
+Do not push directly to `main`. The repository owner retains final review, merge, and publication authority.
 
-## API integrations
+## AI and external tools
 
-The lab is provider-neutral. A project may connect to an AI provider through a documented adapter, using credentials supplied by the person running the analysis. See [API integration guidance](documentation/API_INTEGRATION.md). Never place secrets in source files, commits, issues, or PRs.
+The lab is provider-neutral. AI systems may assist with research, coding, review, and report drafting. Material AI contributions should be disclosed, generated claims and code independently checked, and provider/model details recorded when known. Use documented adapters and credentials supplied locally by the person running the analysis. Never place secrets in source files, commits, issues, or PRs.
 
-## Research areas
+## Relationship to private FI
 
-- [Astrology prediction research](projects/astrology-prediction/PROJECT_BRIEF.md) — the initial project, treated as a hypothesis-testing exercise.
-- [Alternative investment strategies and open research contributions](projects/future-projects/ALTERNATIVE_INVESTMENT_STRATEGIES.md) — an open framework for evaluating options, dividend, equity, quantitative, and capital-preservation approaches relevant to FI research.
-
-## Research status
-
-Astrology-related predictions are treated as hypotheses to test, not established facts. Reports should include appropriate controls, baselines, out-of-sample evaluation, uncertainty, and negative results. See [the astrology project brief](projects/astrology-prediction/PROJECT_BRIEF.md).
-
-## Relationship to FI
-
-This repository is a separate public research workspace. It is not the private FI log, does not contain FI account data, and has no automatic write path into FI. Nothing here becomes an official FI finding unless the owner independently reviews and explicitly approves it.
+This is a separate public research workspace. It is not the private FI log, does not contain private FI account data, and has no automatic write path into private FI. Public contributors do not receive access to private records. Nothing here becomes an official FI finding or is adopted into private FI processes without independent review and explicit owner approval.
