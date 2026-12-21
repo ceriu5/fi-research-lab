@@ -107,7 +107,52 @@ The structure is about clear responsibilities and preventing accidental breakage
 
 A useful small submission is better than a large, unsupported report. Negative findings and failed tests are valuable contributions.
 
-## 8. Review and privacy
+## 8. Bringing your AI assistant into the lab
+
+You can work with an AI assistant you already use (for example, ChatGPT, Claude, Gemini, or another tool). Your AI can help you understand the project, investigate a question, draft research, write or review code, and prepare a contribution. You remain responsible for checking its work and deciding what to submit.
+
+### Step 1 — Accept your GitHub invitation
+
+1. Open the GitHub invitation email and click **View invitation**.
+2. Sign in to GitHub, or create a GitHub account if you do not have one.
+3. Review the repository name and accept the invitation.
+4. Open the [FI Research Lab repository](https://github.com/ceriu5/fi-research-lab) and confirm you can view it.
+
+The email invitation is for your GitHub account. **It does not automatically give your AI assistant access to GitHub.**
+
+### Step 2 — Give your AI the project context
+
+Start a conversation with the AI assistant you want to use. Share this repository link:
+
+https://github.com/ceriu5/fi-research-lab
+
+Then give it a clear instruction, such as:
+
+> I am contributing to the FI Research Lab, a public open-source research project. Please review the repository README, PROJECT_RULES.md, the Contributor Welcome Pack, and the Review Workflow before helping me. Treat the repository's published material as the project source of truth. Help me understand the current research, identify useful open questions, and develop a contribution that follows the project rules. Do not invent project decisions or claim that research has been verified when it has not. Ask me before taking any action that publishes or changes repository content.
+
+If your AI service offers a GitHub connection, you may connect it through that service's official settings and authorization process. Review the permissions requested and grant only the access you are comfortable with. If no GitHub connection is available, the AI can still work from the public repository link and any files or excerpts you provide.
+
+### Step 3 — Work with your AI on a contribution
+
+Ask your AI to help with a specific task, for example:
+
+- Summarize an existing research question and identify what evidence is missing.
+- Develop an independent test of the weekly CSP premium hypothesis.
+- Compare an alternative strategy using clearly stated assumptions.
+- Review a source, calculation, notebook, or proposed method for weaknesses.
+- Draft an issue, research note, test, or pull request description.
+
+Ask it to cite sources, identify data dates, show calculations, state assumptions and limitations, and distinguish research from projections and verified actual results.
+
+### Step 4 — Review and submit the work yourself
+
+Read the AI's output and verify important facts, sources, calculations, and code. Make sure the contribution contains no credentials, personal information, confidential records, or material that is not authorized for public release.
+
+Submit the work through the normal GitHub issue or pull-request process. Your AI can help prepare the files and instructions; you should understand and approve what is submitted. Repository changes remain subject to the lab's published review process.
+
+**Security:** Never give an AI assistant your GitHub password, email password, recovery codes, or personal access token in a chat. Do not paste secrets into prompts. Use only the official authorization flow offered by the AI service, and check its permissions before approving access.
+
+## 9. Review and privacy
 
 - Work submitted to the repository is a proposal until reviewed.
 - Do not push directly to `main`; use a pull request and the published review process.
