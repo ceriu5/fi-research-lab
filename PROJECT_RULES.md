@@ -20,7 +20,7 @@ The collaboration's value is collective learning: shared research, methods, tool
 
 Never commit:
 - API keys, passwords, tokens, private keys, or other credentials.
-- Brokerage statements, trading exports, account identifiers, balances, positions, board materials, or confidential FI records.
+- Account identifiers, financial statements, trading exports, balances, positions, board materials, or other confidential information that is not authorized for public release.
 - Personal identifying information or private correspondence belonging to another person.
 - Data that the contributor does not have permission to publish.
 
@@ -40,7 +40,7 @@ Every substantive experiment should state, where applicable:
 
 Do not present correlation as causation, post-hoc pattern discovery as a successful prediction, or an untested claim as a validated result. Preserve null and negative results.
 
-Keep research, projections, backtests, and paper trading separate from actual transactions and realized performance. Never label modeled or hypothetical outcomes as actual FI receipts or returns.
+Keep research, projections, backtests, and paper trading distinct from verified transactions and realized performance. Never label modeled or hypothetical outcomes as actual receipts or returns.
 
 For strategy comparisons, consider risk, drawdowns, capital usage, liquidity, execution, transaction costs, slippage, and taxes where relevant—not headline returns alone.
 
@@ -60,8 +60,4 @@ These controls are standard safeguards for a shared open-source project. They ar
 
 Disclose when AI systems materially contributed to data processing, analysis, code, or report drafting. Record the provider/model and relevant settings when known. Verify generated claims, calculations, and code independently.
 
-## 6. Separation from private FI
 
-This public repository is not connected to the private FI log. No credentials, automation, or access route may be configured to read or modify the private FI repository or its data. Public contributors do not receive access to private FI records. Any proposed reuse in FI must be reviewed and manually approved as a separate decision.
-
-The separation protects private account information; it does not make the Research Lab private or create a private tier within the lab. The Research Lab remains public from the outset.
