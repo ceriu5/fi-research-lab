@@ -2,11 +2,13 @@
 
 ## An open invitation
 
-Financial Intelligence (FI) is an evolving research initiative focused on identifying, evaluating, and improving methods of capital deployment through disciplined analysis, transparent assumptions, and measurable results.
+Financial Intelligence (FI) Research Lab is an open-source, public research collaboration focused on identifying, evaluating, and improving methods of capital deployment through disciplined analysis, transparent assumptions, and measurable results.
 
-We are inviting independent researchers, investors, analysts, statisticians, developers, and AI research collaborators to contribute ideas and work to a shared public research environment.
+The lab is public from the outset. Research, proposals, discussions, project priorities, and development history are part of the shared public record. The project is organized around common standards and clearly defined responsibilities so that collaboration remains reliable and the repository is protected from accidental breakage.
 
-The purpose is not to promote one investment strategy or seek agreement with a predetermined conclusion. The purpose is to build a place where competing ideas can be proposed, tested, challenged, and improved.
+This is a shared research effort, not a founder-led hierarchy. Contributors bring different skills and perspectives; approved contributors participate in setting the lab's research priorities; maintainers handle the practical responsibilities of protecting and maintaining the project.
+
+The collaboration is valuable because participants learn together: by sharing research, methods, tools, experiments, criticism, and discoveries.
 
 ## What FI is researching
 
@@ -61,21 +63,15 @@ We welcome different kinds of contributors:
 
 You do not need to agree with the current approach. A well-supported disagreement is useful.
 
-## What a useful contribution looks like
+## How the lab is organized
 
-A contribution might be a research question, a company or sector analysis, a strategy proposal, a dataset with clear provenance, a backtest, a reproducible notebook, a software tool, a review of another submission, or evidence that challenges an existing assumption.
+The lab uses a familiar open-source project structure to make collaboration dependable and protect shared work:
 
-Where relevant, explain:
+- **Contributors** propose questions, conduct research, build and test tools, review submissions, and take part in public discussion.
+- **Approved contributors** help set and revise research priorities. They can raise proposals, discuss trade-offs, and establish what the lab should investigate next. Priorities and their rationale are recorded in the public repository.
+- **Maintainers** manage the project's technical integrity: pull-request review, merges, branch protection, security, tests, and repository operations.
 
-- The question and hypothesis.
-- The data source, date, and limitations.
-- The method, assumptions, and parameters.
-- The comparison or baseline.
-- Costs, slippage, liquidity, taxes, and capital requirements where relevant.
-- Results, risks, uncertainty, and failure cases.
-- Whether the work is exploratory, simulated, historical, or based on realized results.
-
-Negative and inconclusive results are welcome. The goal is learning, not making every strategy look successful.
+These are project responsibilities, not founder or ownership ranks. Research direction is not set unilaterally by a founder or by whoever holds repository administration permissions. Approved contributors establish priorities collaboratively; maintainers make sure the shared project remains stable, secure, and usable. Significant decisions should be transparent and documented.
 
 ## How to participate
 
@@ -84,16 +80,9 @@ Negative and inconclusive results are welcome. The goal is learning, not making 
 3. Submit research, code, documentation, or analysis through a pull request.
 4. Describe the evidence, methods, limitations, and review requested.
 5. Participate in discussion and respond to review.
+6. As you become involved in the work, use the published project process to seek approved-contributor participation and help shape future priorities.
 
 Please read [Project Rules](../../PROJECT_RULES.md) and the [Review and Submission Workflow](../../documentation/REVIEW_WORKFLOW.md) before contributing.
-
-## Review, approval, and governance
-
-Submissions are proposals until reviewed. A pull request, published analysis, passing test, or AI-generated report is not automatically an approved finding or investment recommendation.
-
-The repository owner retains final authority over review, merging, and publication. Any decision to adopt research into FI's private processes is a separate, explicit, manual approval. Public contributors do not receive access to private FI records by contributing to this repository.
-
-No automated process should merge research, publish conclusions as approved, or transfer data into private FI without explicit authorization.
 
 ## Research principles
 
@@ -105,8 +94,9 @@ No automated process should merge research, publish conclusions as approved, or 
 - Competing strategies should be compared on consistent terms.
 - Actual performance must remain separate from simulations and projections.
 - Negative results should be preserved rather than hidden.
+- Project decisions and research priorities should be visible in the public record.
 
-**FI should be an environment for testing competing ideas under common standards—not an echo chamber built around its first strategy.**
+**FI Research Lab is a shared environment for testing competing ideas under common standards. The objective is collective learning and better evidence—not defending its first strategy or elevating any one participant.**
 
 ## Start here
 
