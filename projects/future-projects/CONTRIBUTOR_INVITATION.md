@@ -47,11 +47,11 @@ A core FI principle is to keep three categories distinct:
 
 1. **Research:** market observations, company analysis, valuation work, strategy hypotheses, and independent findings.
 2. **Projections:** estimates, scenarios, backtests, paper trading, and modeled outcomes based on stated assumptions.
-3. **Actuals:** verified transactions and realized results recorded through the separate private FI process.
+3. **Actuals:** verified transactions and realized results supported by evidence and authorized for publication.
 
 A modeled return is not an actual return. A quoted option premium is not necessarily realized profit. Paper trades and backtests must never be represented as actual FI receipts or performance.
 
-This public repository is for research and collaboration. It does not contain the private FI log, brokerage records, account information, or confidential portfolio details. There is no automatic connection or write path from this repository into private FI records.
+This public repository is for research and collaboration. Contributors should publish only information they have permission to share. Do not include confidential portfolio details, account identifiers, credentials, or personal financial records.
 
 ## Who should contribute
 
