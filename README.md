@@ -9,7 +9,7 @@ The first project is **astrology prediction research**. The lab is intentionally
 - **Research first:** document questions, hypotheses, data, methods, baselines, results, and limitations.
 - **Evidence over assertion:** distinguish observations, interpretations, predictions, and conclusions.
 - **Reproducibility:** record data provenance, timestamps, software versions, parameters, and random seeds where applicable.
-- **Human review:** contributions are proposals until reviewed and explicitly accepted by the repository owner.
+- **Human review:** contributions are proposals until reviewed and explicitly accepted.
 - **Privacy by default:** use synthetic or anonymized examples. Never commit personal birth details, private records, brokerage/account exports, credentials, API keys, or confidential FI material.
 
 ## Repository layout
@@ -19,15 +19,19 @@ The first project is **astrology prediction research**. The lab is intentionally
 - `documentation/` — integration and review procedures.
 - `tests/` — automated checks.
 
+## How to participate
+
+Start with the [Invitation to Contribute](INVITATION_TO_CONTRIBUTE.md) and [Human Contributor Handbook](HUMAN_CONTRIBUTOR_HANDBOOK.md). The lab welcomes questions, research proposals, evidence, replication attempts, constructive criticism, and AI-assisted work.
+
 ## Contribution workflow
 
-1. Create a branch for a specific change.
+1. Create a branch for a specific change, or open an issue/discussion where enabled.
 2. Add the work with a clear description and supporting evidence.
-3. Open a pull request (PR) against `main`.
-4. The repository owner reviews the methods, evidence, privacy, and code.
-5. Only the owner decides whether to merge or adopt a result.
+3. Open a pull request (PR) against `main` for repository changes.
+4. Follow the [Project Rules](PROJECT_RULES.md) and [Public Record Governance](CONTRIBUTOR_GOVERNANCE.md).
+5. Routine curation may be delegated to approved public curators. Substantive research acceptance, project governance, and curator appointments remain subject to private FI administrator approval.
 
-Do not push directly to `main`. Do not merge your own PR unless the owner has explicitly authorized that process.
+Do not push directly to `main`. Do not merge your own PR unless the owner has explicitly authorized that process. Public curator status does not grant access to private FI records, repositories, accounts, or systems.
 
 ## API integrations
 
