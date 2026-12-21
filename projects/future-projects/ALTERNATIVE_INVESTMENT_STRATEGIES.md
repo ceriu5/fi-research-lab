@@ -8,6 +8,23 @@ The research workspace welcomes contributors who want to propose, investigate, c
 
 The examples below are starting points, not an exhaustive list.
 
+## Initial premium-harvesting hypothesis
+
+One indicative hypothesis is whether a disciplined cash-secured put strategy can target premium receipts in the neighborhood of 1% per weekly cycle while maintaining acceptable downside risk, liquidity, and capital efficiency. This is a research benchmark—not a promised return, guaranteed outcome, or instruction to trade.
+
+Research should test, rather than assume, the value of:
+
+- Selecting expirations and strikes with reference to premium yield, downside exposure, and the intended holding period.
+- Option-chain depth, open interest, trading volume, bid/ask spreads, and realistic execution.
+- Implied volatility and probability estimates, including how well those measures describe actual outcomes.
+- Underlying company quality, balance-sheet strength, valuation, and independently sourced fair-value estimates.
+- Upcoming ex-dividend dates and dividend sustainability as contextual factors, not automatic reasons to select a security.
+- Market capitalization, sector exposure, event risk, earnings dates, and company-specific catalysts.
+- Assignment outcomes, the cost of holding assigned shares, and whether covered calls offer an attractive next step.
+- Cash collateral, buying power, position sizing, concentration, and portfolio-level drawdown.
+
+A high quoted premium alone is not evidence of an attractive trade. Premium must be considered alongside the probability and severity of loss, capital tied up, liquidity, execution, and the quality and valuation of the underlying asset. Dividend income should not be treated as guaranteed mitigation for a declining share price.
+
 ## Potential research areas
 
 ### Options-based income strategies
