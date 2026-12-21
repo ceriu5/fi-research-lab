@@ -1,8 +1,10 @@
-# FI Research Lab — Prospect Welcome Pack
+# FI Research Lab — Welcome Pack
 
 Welcome to the Financial Intelligence (FI) Research Lab.
 
-This is an open research workspace for people and AI collaborators who want to investigate investment strategies, test assumptions, build useful tools, and challenge conclusions with evidence. You do not need to be an options expert, agree with the current strategy, or have a large project ready. A focused question and a careful piece of work are enough to begin.
+This is an open-source, public research workspace for people and AI collaborators who want to investigate investment strategies, test assumptions, build useful tools, and challenge conclusions with evidence. The lab is public from the outset. Its research, discussions, proposals, priorities, and development history form a shared public record.
+
+The lab is organized around common open-source project practices. It is not a founder-led hierarchy: contributors collaborate on the research, approved contributors help set priorities, and maintainers protect the integrity and continuity of the shared project.
 
 ## 1. What FI is doing now
 
@@ -19,9 +21,9 @@ The current research model examines:
 
 Covered calls are a related follow-on area when shares are assigned or otherwise held. Other strategies are welcome and may complement, improve, or replace the initial approach if the evidence supports that.
 
-## 2. What you can contribute right now
+## 2. What you can contribute
 
-Choose one small, useful task. You can work independently or propose a new research question.
+Choose a research question, a small practical task, or a new direction.
 
 ### Strategy and options research
 - Compare CSP candidates using a consistent template.
@@ -51,16 +53,14 @@ Choose one small, useful task. You can work independently or propose a new resea
 
 ## 3. Good first projects
 
-These are ready-to-start research tasks:
-
 1. **Test the weekly 1% CSP hypothesis.** Define the denominator, holding period, realized versus quoted premium, fees, assignment treatment, and drawdown measures. Show how often the target is reached and what risks accompany it.
-2. **Measure option-chain quality.** Propose a repeatable score using open interest, volume, bid/ask spread, and available strikes/expirations. Explain why each measure matters.
+2. **Measure option-chain quality.** Propose a repeatable score using open interest, volume, bid/ask spread, and available strikes/expirations.
 3. **Build an assignment study.** Compare premium-only outcomes with outcomes after assignment, including subsequent share-price movement and capital tied up.
 4. **Evaluate covered calls.** Test when covered calls improve income and when they cap recovery or add risk.
 5. **Compare an alternative strategy.** Use the same capital, time period, costs, and risk measures as the CSP baseline.
 6. **Audit a valuation method.** Compare fair-value estimates with observed outcomes and document uncertainty rather than treating any single analyst target as truth.
 
-To propose a different project, open a GitHub issue with the question, why it matters, and what evidence could answer it.
+To propose a different project or help shape priorities, open a GitHub issue and explain the question, why it matters, and what evidence could answer it.
 
 ## 4. What you can learn here
 
@@ -72,7 +72,7 @@ Contributors can develop practical experience in:
 - Research communication: documenting methods, citing sources, stating limitations, and explaining results clearly.
 - Critical evaluation: separating a plausible story from evidence and learning from negative or inconclusive results.
 
-Learning is collaborative. Contributors should explain their methods and ask questions; no one is expected to know everything before starting.
+The collaboration is a collective learning process. Sharing methods, explaining findings, asking questions, and challenging assumptions helps everyone develop.
 
 ## 5. The FI evidence standard: Research / Projections / Actuals
 
@@ -86,7 +86,17 @@ Keep these categories separate in every contribution:
 
 The public Research Lab works with research and projections. Private FI records actual account activity separately. Do not claim access to, or attempt to reconstruct, private FI performance.
 
-## 6. How to submit work
+## 6. How the lab works
+
+The lab follows standard open-source project practices to protect shared work and keep collaboration dependable:
+
+- **Contributors** submit research, code, tests, documentation, and reviews.
+- **Approved contributors** collectively establish research priorities. Proposals, discussion, and decisions are recorded publicly so the direction of the lab is visible to everyone.
+- **Maintainers** administer the repository: review pull requests, manage merges and branch protections, maintain tests and workflows, and address security or technical issues.
+
+The structure is about clear responsibilities and preventing accidental breakage—not founder status or personal hierarchy. Repository administration does not grant unilateral control over research priorities.
+
+## 7. How to submit work
 
 1. Read the [Project Rules](../../PROJECT_RULES.md) and [Review Workflow](../../documentation/REVIEW_WORKFLOW.md).
 2. Browse the current projects and open issues.
@@ -97,20 +107,19 @@ The public Research Lab works with research and projections. Private FI records 
 
 A useful small submission is better than a large, unsupported report. Negative findings and failed tests are valuable contributions.
 
-## 7. Review and privacy
+## 8. Review and privacy
 
 - Work submitted to the repository is a proposal until reviewed.
-- Do not push directly to `main`; use a pull request.
-- The repository owner retains final review, merge, and publication authority.
-- Contributors do not approve their own work for official FI adoption.
+- Do not push directly to `main`; use a pull request and the published review process.
+- Maintainers review and merge contributions under standard repository safeguards.
+- Approved contributors set research priorities through the public collaborative process.
 - This public repository is separate from the private FI log. It contains no private brokerage records, account balances, positions, credentials, or confidential data.
 - There is no automatic write path from this repository into private FI. Any adoption into private FI requires separate, explicit, manual approval.
 - Never commit API keys, passwords, account exports, or private personal information.
 - Disclose meaningful AI assistance and independently verify AI-generated claims and code.
 
-## 8. Your first contribution
+## Your first contribution
 
-If you are new, start with one of these:
 - Pick a current research question and write a one-page evidence review.
 - Reproduce or challenge a published strategy claim.
 - Propose a measurable way to assess option-chain liquidity.
