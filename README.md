@@ -33,6 +33,11 @@ Do not push directly to `main`. Do not merge your own PR unless the owner has ex
 
 The lab is provider-neutral. A project may connect to an AI provider through a documented adapter, using credentials supplied by the person running the analysis. See [API integration guidance](documentation/API_INTEGRATION.md). Never place secrets in source files, commits, issues, or PRs.
 
+## Research areas
+
+- [Astrology prediction research](projects/astrology-prediction/PROJECT_BRIEF.md) — the initial project, treated as a hypothesis-testing exercise.
+- [Alternative investment strategies and open research contributions](projects/future-projects/ALTERNATIVE_INVESTMENT_STRATEGIES.md) — an open framework for evaluating options, dividend, equity, quantitative, and capital-preservation approaches relevant to FI research.
+
 ## Research status
 
 Astrology-related predictions are treated as hypotheses to test, not established facts. Reports should include appropriate controls, baselines, out-of-sample evaluation, uncertainty, and negative results. See [the astrology project brief](projects/astrology-prediction/PROJECT_BRIEF.md).
