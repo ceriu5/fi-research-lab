@@ -49,7 +49,7 @@ A core FI principle is to keep three categories distinct:
 2. **Projections:** estimates, scenarios, backtests, paper trading, and modeled outcomes based on stated assumptions.
 3. **Actuals:** verified transactions and realized results supported by evidence and authorized for publication.
 
-A modeled return is not an actual return. A quoted option premium is not necessarily realized profit. Paper trades and backtests must never be represented as actual FI receipts or performance.
+A modeled return is not an actual return. A quoted option premium is not necessarily realized profit. Paper trades and backtests must never be represented as verified realized results.
 
 This public repository is for research and collaboration. Contributors should publish only information they have permission to share. Do not include confidential portfolio details, account identifiers, credentials, or personal financial records.
 
