@@ -91,9 +91,9 @@ All proposed strategies remain research concepts until independently evaluated a
 
 ## Research integrity and separation of records
 
-- Keep research hypotheses, modeled returns, backtests, and projections clearly separate from actual FI transactions and realized performance.
+- Keep research hypotheses, modeled returns, backtests, and projections clearly distinct from verified transactions and realized performance.
 - Do not treat hypothetical premiums, projected income, paper trades, or backtested results as actual receipts or realized returns.
 - Disclose assumptions, data sources, timestamps, transaction costs, and known limitations.
 - Preserve negative, inconclusive, and conflicting results.
-- Do not include private FI account information, brokerage exports, balances, positions, credentials, or confidential records in this public repository.
-- Any adoption into FI's private process requires independent review and explicit owner approval; there is no automatic transfer from this public research workspace into the private FI record.
+- Do not include account information, brokerage exports, balances, positions, credentials, or confidential records that are not authorized for public release.
+- Any decision to act on a research finding should be made independently; publication in this repository is not an instruction or authorization to trade.
