@@ -6,7 +6,7 @@
 2. Create a descriptive branch, for example `research/holdout-baseline`.
 3. Make a focused change.
 4. Run relevant tests and inspect the complete diff.
-5. Confirm no secrets, personal data, private financial data, or confidential material are included.
+5. Confirm no secrets, personal data, confidential financial data, or material lacking permission for public release are included.
 6. Open a PR against `main`.
 
 A useful PR description answers:
@@ -21,7 +21,7 @@ A useful PR description answers:
 
 Approved contributors participate in setting and revising the lab's research priorities. They may propose priorities, discuss trade-offs, identify dependencies, and agree on what the lab should investigate next. Priority-setting discussions and resulting decisions should be recorded in public issues, discussions, project boards, or decision notes so that the rationale remains accessible.
 
-Priority setting is collaborative and concerns the direction of the public research lab. It is separate from technical permission to merge code and separate from any decision about whether private FI processes adopt a finding.
+Priority setting is collaborative and concerns the direction of the public research lab. It is separate from technical permission to merge code.
 
 ## Maintainers
 
@@ -35,4 +35,4 @@ Maintainer permissions are operational responsibilities, not a founder-based gov
 
 A PR, passing test, or generated report is not automatically an approved FI conclusion. Research findings should be reviewed on their evidence and limitations. The public lab's priority-setting and governance decisions are recorded publicly.
 
-Transfer into the private FI environment, if ever desired, is a separate manual decision requiring explicit approval. The private FI log and account records remain outside this public repository.
+Research conclusions stand on their published evidence, methods, and limitations. Any decision to act on a finding is outside the scope of this repository.
