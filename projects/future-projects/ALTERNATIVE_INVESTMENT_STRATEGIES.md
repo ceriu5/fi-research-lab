@@ -87,7 +87,7 @@ The objective is not to defend one strategy. It is to identify, test, and improv
 
 **Good research can validate an existing approach, improve it, or demonstrate why an entirely different approach deserves consideration.**
 
-All proposed strategies remain research concepts until independently evaluated and explicitly approved through the appropriate FI governance process. Submission, discussion, or publication in this research workspace does not constitute an investment recommendation, authorization to trade, or approval for inclusion in FI's actual portfolio or performance record.
+All proposed strategies remain research concepts until independently evaluated and explicitly approved through the lab's published research review process. Submission, discussion, or publication in this research workspace does not constitute an investment recommendation or an instruction to trade.
 
 ## Research integrity and separation of records
 
