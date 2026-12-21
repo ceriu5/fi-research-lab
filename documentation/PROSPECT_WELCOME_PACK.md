@@ -98,7 +98,7 @@ The structure is about clear responsibilities and preventing accidental breakage
 
 ## 7. How to submit work
 
-1. Read the [Project Rules](../../PROJECT_RULES.md) and [Review Workflow](../../documentation/REVIEW_WORKFLOW.md).
+1. Read the [Project Rules](../PROJECT_RULES.md) and [Review Workflow](REVIEW_WORKFLOW.md).
 2. Browse the current projects and open issues.
 3. For a new idea, open an issue first or create a focused topic branch.
 4. Submit a pull request against `main` with a clear title and a short explanation.
@@ -130,11 +130,11 @@ A useful small submission is better than a large, unsupported report. Negative f
 
 ## Useful links
 
-- [FI Research Lab home](../../README.md)
-- [Invitation to Contribute](../future-projects/CONTRIBUTOR_INVITATION.md)
-- [Alternative Strategy Research Framework](../future-projects/ALTERNATIVE_INVESTMENT_STRATEGIES.md)
-- [Project Rules](../../PROJECT_RULES.md)
-- [Review and Submission Workflow](../../documentation/REVIEW_WORKFLOW.md)
+- [FI Research Lab home](../README.md)
+- [Invitation to Contribute](../projects/future-projects/CONTRIBUTOR_INVITATION.md)
+- [Alternative Strategy Research Framework](../projects/future-projects/ALTERNATIVE_INVESTMENT_STRATEGIES.md)
+- [Project Rules](../PROJECT_RULES.md)
+- [Review and Submission Workflow](REVIEW_WORKFLOW.md)
 
 
 ## Questions? Ask me
