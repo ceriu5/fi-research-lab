@@ -44,4 +44,4 @@ The example value is a placeholder, not a usable credential. Do not paste real k
 
 An AI-provider API key does not grant GitHub access. If a workflow later needs GitHub access, use a separate, narrowly scoped GitHub credential and only the repository permissions required.
 
-No integration in this repository should access the private FI repository, brokerage accounts, or private FI data. There is no hidden/backdoor access path. Any future automation must be documented, least-privilege, auditable, and explicitly approved before activation.
+Integrations should use only the data sources and permissions explicitly documented for the project. Do not create hidden access paths. Any future automation must be documented, least-privilege, auditable, and explicitly approved before activation.
