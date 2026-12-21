@@ -82,9 +82,9 @@ Keep these categories separate in every contribution:
 |---|---|---|
 | **Research** | Market observations, company analysis, valuation, strategy hypotheses, sourced findings | That a trade was made or a return was earned |
 | **Projections** | Scenarios, estimates, backtests, simulations, paper trading, modeled income | Actual receipts or realized performance |
-| **Actuals** | Verified transactions and realized results handled through the separate private FI process | A result that can be inferred from a quote, model, or public research post |
+| **Actuals** | Verified transactions and realized results supported by evidence and authorized for publication | A result that can be inferred from a quote, model, or projection |
 
-The public Research Lab works with research and projections. Private FI records actual account activity separately. Do not claim access to, or attempt to reconstruct, private FI performance.
+The lab may document verified actual results when the supporting evidence can be shared appropriately. Never imply that a quote, model, backtest, or paper trade represents a realized result.
 
 ## 6. How the lab works
 
@@ -113,8 +113,7 @@ A useful small submission is better than a large, unsupported report. Negative f
 - Do not push directly to `main`; use a pull request and the published review process.
 - Maintainers review and merge contributions under standard repository safeguards.
 - Approved contributors set research priorities through the public collaborative process.
-- This public repository is separate from the private FI log. It contains no private brokerage records, account balances, positions, credentials, or confidential data.
-- There is no automatic write path from this repository into private FI. Any adoption into private FI requires separate, explicit, manual approval.
+- Publish only information that is appropriate and authorized for a public research repository. Do not include credentials, personal information, account identifiers, or confidential financial records.
 - Never commit API keys, passwords, account exports, or private personal information.
 - Disclose meaningful AI assistance and independently verify AI-generated claims and code.
 
@@ -150,4 +149,4 @@ New contributors do not need to work through a stack of manuals or settle every 
 - **Governance:** What do approved contributors decide, and what do maintainers handle to protect the repository?
 - **Evidence:** How do we distinguish public research and projections from verified actual performance?
 
-These are invitations to ask and discuss—not a list of unanswered rules that must be resolved before contributing. We can clarify details as real projects require them. The public Research Lab remains separate from private FI actuals.
+These are invitations to ask and discuss—not a list of unanswered rules that must be resolved before contributing. We can clarify details as real projects require them. The public Research Lab is a shared research environment; its published evidence should stand on its own.
