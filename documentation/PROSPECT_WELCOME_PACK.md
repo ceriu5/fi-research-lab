@@ -1,0 +1,128 @@
+# FI Research Lab — Prospect Welcome Pack
+
+Welcome to the Financial Intelligence (FI) Research Lab.
+
+This is an open research workspace for people and AI collaborators who want to investigate investment strategies, test assumptions, build useful tools, and challenge conclusions with evidence. You do not need to be an options expert, agree with the current strategy, or have a large project ready. A focused question and a careful piece of work are enough to begin.
+
+## 1. What FI is doing now
+
+FI's current working strategy is **options premium harvesting**, beginning with cash-secured puts (CSPs). The research question is whether disciplined put selling can generate recurring premium income—using roughly 1% per weekly options cycle as an indicative target—without taking unacceptable downside, liquidity, concentration, or capital-allocation risk.
+
+That 1% figure is a hypothesis to examine, not a promise, guarantee, or performance claim. Premium received is not the same as net profit. Assignment, share-price declines, execution costs, and capital tied up all matter.
+
+The current research model examines:
+- Underlying company quality, financial condition, valuation, and downside exposure.
+- Option-chain depth, open interest, trading volume, bid/ask spreads, implied volatility, strike selection, and expiration.
+- Premium relative to collateral committed, time at risk, and plausible downside.
+- Upcoming ex-dividend dates and dividend sustainability where relevant—not as automatic buy signals.
+- Assignment decisions, covered-call possibilities, position sizing, and portfolio-level exposure.
+
+Covered calls are a related follow-on area when shares are assigned or otherwise held. Other strategies are welcome and may complement, improve, or replace the initial approach if the evidence supports that.
+
+## 2. What you can contribute right now
+
+Choose one small, useful task. You can work independently or propose a new research question.
+
+### Strategy and options research
+- Compare CSP candidates using a consistent template.
+- Study how premium yield changes with strike, expiration, implied volatility, and collateral.
+- Investigate option-chain depth and liquidity: open interest, volume, spreads, and execution quality.
+- Examine assignment outcomes and the trade-off between premium collected and downside exposure.
+- Test covered-call approaches after assignment.
+- Challenge the 1% weekly target with historical data, realistic costs, and drawdown analysis.
+
+### Company and valuation research
+- Prepare a concise company-quality and balance-sheet review.
+- Compare market price with independent fair-value estimates and explain uncertainty.
+- Assess dividend coverage, sustainability, and ex-dividend timing.
+- Identify business, sector, regulatory, financing, or event risks that could change the thesis.
+
+### Quantitative, data, and software work
+- Build or improve an options screener, chain-depth measure, or candidate-ranking method.
+- Create reproducible backtests with documented assumptions and survivorship/bias checks.
+- Develop tools for volatility, liquidity, assignment, exposure, and capital-efficiency analysis.
+- Improve charts, research templates, data validation, tests, and report automation.
+
+### Independent review
+- Replicate another contributor's analysis.
+- Find missing assumptions, weak data, look-ahead bias, or misleading comparisons.
+- Produce a counter-analysis or document why a strategy does not work.
+- Compare alternative strategies against the same risk and performance measures.
+
+## 3. Good first projects
+
+These are ready-to-start research tasks:
+
+1. **Test the weekly 1% CSP hypothesis.** Define the denominator, holding period, realized versus quoted premium, fees, assignment treatment, and drawdown measures. Show how often the target is reached and what risks accompany it.
+2. **Measure option-chain quality.** Propose a repeatable score using open interest, volume, bid/ask spread, and available strikes/expirations. Explain why each measure matters.
+3. **Build an assignment study.** Compare premium-only outcomes with outcomes after assignment, including subsequent share-price movement and capital tied up.
+4. **Evaluate covered calls.** Test when covered calls improve income and when they cap recovery or add risk.
+5. **Compare an alternative strategy.** Use the same capital, time period, costs, and risk measures as the CSP baseline.
+6. **Audit a valuation method.** Compare fair-value estimates with observed outcomes and document uncertainty rather than treating any single analyst target as truth.
+
+To propose a different project, open a GitHub issue with the question, why it matters, and what evidence could answer it.
+
+## 4. What you can learn here
+
+Contributors can develop practical experience in:
+- Options mechanics: puts, calls, collateral, assignment, expiration, open interest, implied volatility, and liquidity.
+- Valuation and company analysis: financial statements, cash flow, balance-sheet strength, dividends, and valuation uncertainty.
+- Quantitative research: screening, hypothesis design, backtesting, statistical comparison, and risk measurement.
+- Software and data workflows: Python, reproducible notebooks, data cleaning, validation, visualization, and GitHub collaboration.
+- Research communication: documenting methods, citing sources, stating limitations, and explaining results clearly.
+- Critical evaluation: separating a plausible story from evidence and learning from negative or inconclusive results.
+
+Learning is collaborative. Contributors should explain their methods and ask questions; no one is expected to know everything before starting.
+
+## 5. The FI evidence standard: Research / Projections / Actuals
+
+Keep these categories separate in every contribution:
+
+| Category | What belongs here | What it does not prove |
+|---|---|---|
+| **Research** | Market observations, company analysis, valuation, strategy hypotheses, sourced findings | That a trade was made or a return was earned |
+| **Projections** | Scenarios, estimates, backtests, simulations, paper trading, modeled income | Actual receipts or realized performance |
+| **Actuals** | Verified transactions and realized results handled through the separate private FI process | A result that can be inferred from a quote, model, or public research post |
+
+The public Research Lab works with research and projections. Private FI records actual account activity separately. Do not claim access to, or attempt to reconstruct, private FI performance.
+
+## 6. How to submit work
+
+1. Read the [Project Rules](../../PROJECT_RULES.md) and [Review Workflow](../../documentation/REVIEW_WORKFLOW.md).
+2. Browse the current projects and open issues.
+3. For a new idea, open an issue first or create a focused topic branch.
+4. Submit a pull request against `main` with a clear title and a short explanation.
+5. Include sources, data dates, assumptions, methods, limitations, and what kind of review you want.
+6. Respond to questions and revise the work when needed.
+
+A useful small submission is better than a large, unsupported report. Negative findings and failed tests are valuable contributions.
+
+## 7. Review and privacy
+
+- Work submitted to the repository is a proposal until reviewed.
+- Do not push directly to `main`; use a pull request.
+- The repository owner retains final review, merge, and publication authority.
+- Contributors do not approve their own work for official FI adoption.
+- This public repository is separate from the private FI log. It contains no private brokerage records, account balances, positions, credentials, or confidential data.
+- There is no automatic write path from this repository into private FI. Any adoption into private FI requires separate, explicit, manual approval.
+- Never commit API keys, passwords, account exports, or private personal information.
+- Disclose meaningful AI assistance and independently verify AI-generated claims and code.
+
+## 8. Your first contribution
+
+If you are new, start with one of these:
+- Pick a current research question and write a one-page evidence review.
+- Reproduce or challenge a published strategy claim.
+- Propose a measurable way to assess option-chain liquidity.
+- Submit a small code improvement with a test.
+- Review an existing contribution and identify one strength, one weakness, and one next test.
+
+**The goal is not to prove that the current strategy is right. The goal is to find out what works, under what conditions, at what risk—and to make the evidence useful to everyone.**
+
+## Useful links
+
+- [FI Research Lab home](../../README.md)
+- [Invitation to Contribute](../future-projects/CONTRIBUTOR_INVITATION.md)
+- [Alternative Strategy Research Framework](../future-projects/ALTERNATIVE_INVESTMENT_STRATEGIES.md)
+- [Project Rules](../../PROJECT_RULES.md)
+- [Review and Submission Workflow](../../documentation/REVIEW_WORKFLOW.md)
