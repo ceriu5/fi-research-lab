@@ -135,3 +135,19 @@ A useful small submission is better than a large, unsupported report. Negative f
 - [Alternative Strategy Research Framework](../future-projects/ALTERNATIVE_INVESTMENT_STRATEGIES.md)
 - [Project Rules](../../PROJECT_RULES.md)
 - [Review and Submission Workflow](../../documentation/REVIEW_WORKFLOW.md)
+
+
+## Questions? Ask me
+
+New contributors do not need to work through a stack of manuals or settle every operating detail before getting involved. If something is unclear, ask. Useful questions include:
+
+- **Purpose:** What is the lab trying to learn, and how are priorities decided?
+- **Strategy:** Why begin with cash-secured puts and a roughly 1% weekly premium benchmark? What would make us change direction?
+- **Research:** What sources, assumptions, risk measures, and review standards should an analysis include?
+- **Alternatives:** Can I propose a different strategy or challenge the current approach? Yes—independent and opposing research is welcome.
+- **AI:** How should AI tools be used, checked, and credited?
+- **GitHub:** Where should I post an idea, submit research, or propose code changes?
+- **Governance:** What do approved contributors decide, and what do maintainers handle to protect the repository?
+- **Evidence:** How do we distinguish public research and projections from verified actual performance?
+
+These are invitations to ask and discuss—not a list of unanswered rules that must be resolved before contributing. We can clarify details as real projects require them. The public Research Lab remains separate from private FI actuals.
