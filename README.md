@@ -24,7 +24,7 @@ FI research uses three distinct categories:
 
 - **Research:** market data, company analysis, valuation, strategy hypotheses, and independent findings.
 - **Projections:** scenarios, estimates, backtests, paper trading, and modeled outcomes.
-- **Actuals:** verified transactions and realized results maintained separately through the private FI process.
+- **Actuals:** verified transactions and realized results that are documented with appropriate evidence and permission to publish.
 
 Do not present hypothetical premiums, modeled income, backtests, or paper trades as actual receipts or realized performance.
 
@@ -36,7 +36,7 @@ Do not present hypothetical premiums, modeled income, backtests, or paper trades
 - **Fair comparison:** account for risk, drawdowns, costs, slippage, liquidity, capital usage, and taxes where relevant—not headline return alone.
 - **Collaborative governance:** approved contributors establish research priorities through public discussion and recorded decisions.
 - **Maintained project integrity:** maintainers administer review, merge, security, and repository-protection processes to prevent accidental breakage and preserve quality.
-- **Privacy by default:** never commit private FI records, brokerage/account exports, balances, positions, credentials, API keys, or confidential material.
+- **Privacy by default:** never commit credentials, personal information, account exports, or confidential material that is not authorized for public release.
 
 ## Repository layout
 
@@ -71,6 +71,4 @@ The collaboration is grounded in collective learning: sharing methods, evidence,
 
 The lab is provider-neutral. AI systems may assist with research, coding, review, and report drafting. Material AI contributions should be disclosed, generated claims and code independently checked, and provider/model details recorded when known. Use documented adapters and credentials supplied locally by the person running the analysis. Never place secrets in source files, commits, issues, or PRs.
 
-## Relationship to private FI
 
-This public research workspace is separate from the private FI log and actual account records. Public contributors do not receive access to private records. Nothing here is automatically written into private FI. Any proposed adoption into private FI processes is a separate decision requiring explicit manual approval. This separation does not limit or gate the public status of the Research Lab: the lab itself remains public from the outset.
