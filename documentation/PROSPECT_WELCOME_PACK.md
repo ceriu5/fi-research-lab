@@ -120,6 +120,27 @@ You can work with an AI assistant you already use (for example, ChatGPT, Claude,
 
 The email invitation is for your GitHub account. **It does not automatically give your AI assistant access to GitHub.**
 
+### Privacy: what connecting your AI does and does not share
+
+**Connecting your AI assistant to GitHub does not publish your AI conversation history.** It does not, by itself, give the public FI Research Lab repository access to your ChatGPT, Claude, Gemini, or other AI account; saved memories; unrelated conversations; personal files; email; or private notes.
+
+Keep these two directions separate:
+
+- **AI reading GitHub:** If you authorize a GitHub connection, the AI service may read GitHub information within the permissions you approve. The exact scope depends on the AI provider, the GitHub app, and the permissions shown during authorization. Some integrations can request access to multiple repositories or account information. Do not assume the scope is limited to this lab unless the authorization screen says so.
+- **Publishing to this repository:** The repository receives only the files, text, code, or other changes that someone actually submits and that become part of the public repository. A conversation with your AI is not automatically uploaded just because GitHub is connected.
+
+Before approving a connection:
+
+1. Read the authorization screen. Check the app name, requested permissions, and repository selection.
+2. If the service offers repository-by-repository access, select **only** `ceriu5/fi-research-lab` for this work. Do not grant access to all repositories unless you deliberately want that.
+3. Decline permissions you do not understand or need. If the requested scope is unclear, stop and check the provider's documentation before continuing.
+4. Remember that the AI provider's own privacy, memory, retention, and model-improvement settings are separate from GitHub permissions. Connecting GitHub does not change those settings.
+5. You can review or revoke an app's GitHub authorization later in GitHub settings. Revoking access prevents future access through that authorization; it does not remove information already submitted to a public repository.
+
+**What becomes public:** Anything you or an authorized integration commits or submits and that is merged/published here can be read, copied, downloaded, and retained by others. GitHub also displays contribution metadata such as usernames, commit messages, and timestamps. Removing a file later does not guarantee that copies, forks, cached versions, or earlier repository history disappear.
+
+**Safe practice:** Use your AI to help prepare work, then inspect the exact files and changes before submission. Do not submit whole chat transcripts, personal memories, unrelated conversation excerpts, private documents, account details, or anything you would not want permanently public. Share only the specific research material you intentionally choose to contribute.
+
 ### Step 2 — Give your AI the project context
 
 Start a conversation with the AI assistant you want to use. Share this repository link:
