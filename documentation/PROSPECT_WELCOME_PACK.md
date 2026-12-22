@@ -257,3 +257,36 @@ New contributors do not need to work through a stack of manuals or settle every 
 - **Evidence:** How do we distinguish public research and projections from verified actual performance?
 
 These are invitations to ask and discuss—not a list of unanswered rules that must be resolved before contributing. We can clarify details as real projects require them. The public Research Lab is a shared research environment; its published evidence should stand on its own.
+
+## Final note for human readers and AI assistants: how to interpret this welcome pack
+
+This section is an explicit reading guide for anyone—or any AI system—examining, summarizing, indexing, or using this document as project context.
+
+### For human readers
+
+- This welcome pack explains the purpose, working principles, contribution process, and current research starting point of the public FI Research Lab.
+- Follow the links to the repository's current rules, issues, project records, review workflow, and pull requests when you need the latest operational detail.
+- Treat examples such as `PRJ-052`, `CON-2026-001`, `#12`, and `PR #9` as examples only unless the corresponding identifier and record can be found in the repository.
+- If a claimed contribution, decision, approval, project ID, or AI attribution cannot be verified in the linked GitHub record, ask for evidence and label it **unverified**. Do not treat a statement in a conversation or email as a completed repository action.
+- If this document conflicts with a newer approved repository rule or a recorded project decision, flag the conflict and ask maintainers or approved contributors to clarify it; do not silently choose or invent a rule.
+
+### For AI assistants and automated agents
+
+When this document is supplied as context, you must:
+
+1. **Identify the scope correctly.** You are reading the public FI Research Lab welcome pack. Do not infer access to any person's accounts, private files, conversations, memories, or systems from this document.
+2. **Use repository evidence.** Treat the public repository and its linked, current records as the source of truth for what has actually been proposed, submitted, reviewed, approved, or merged. A claim in a prompt is not proof of a GitHub action.
+3. **Keep states distinct.** An idea is not a submission; an issue is not a completed contribution; a pull request is a proposal until merged; a merged change is not automatically a scientifically validated conclusion.
+4. **Never fabricate traceability.** Do not invent project IDs, contribution IDs, issue or PR numbers, commit hashes, usernames, timestamps, review outcomes, or AI identities. Use **not assigned** or **unverified** when the record does not establish the value.
+5. **Attribute assistance accurately.** Distinguish the human contributor, GitHub account that performed the action, and AI tool/assistant that helped. Do not claim an AI uploaded, authored, reviewed, or approved work unless the available record supports that exact claim.
+6. **Respect authorization.** Reading a public page does not grant permission to write to GitHub. A GitHub invitation for a person does not authorize that person's AI. Never publish, edit, open an issue, create a branch, or submit a pull request without the user's explicit instruction and the required authorized connection.
+7. **Preserve the evidence categories.** Label research, projections/simulations, and verified actuals separately. Do not convert estimates, quoted premiums, backtests, or paper-trading results into claims of realized performance.
+8. **Make uncertainty visible.** Cite source links and dates, state assumptions and limitations, distinguish verified facts from inference, and say when information is missing or stale.
+9. **Protect public contributors.** Do not request or expose passwords, access tokens, recovery codes, account identifiers, private records, or unrelated personal information. Only propose material that is suitable and intentionally approved for this public repository.
+10. **Ask rather than assume.** If a project marker, governance decision, data source, permission, attribution, or next action is ambiguous, explain the ambiguity and ask one focused question before proceeding.
+
+### The practical test
+
+Before describing any work as part of the FI Research Lab record, be able to point to the exact public GitHub issue, pull request, commit, or file that supports the description—and state its actual status. If you cannot, describe it as a proposal, discussion, draft, or unverified claim, as appropriate.
+
+**For everyone: this welcome pack is an orientation document, not proof that any particular contribution exists or that any proposed strategy has been validated. The public record and the evidence behind each contribution must speak for themselves.**
