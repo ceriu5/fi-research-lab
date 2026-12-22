@@ -183,6 +183,47 @@ Submit the work through the normal GitHub issue or pull-request process. Your AI
 - Never commit API keys, passwords, account exports, or private personal information.
 - Disclose meaningful AI assistance and independently verify AI-generated claims and code.
 
+## 10. Contribution logs, project markers, and AI attribution
+
+Every contribution should be traceable in the public GitHub record. A contribution log is not created merely because someone discusses work with an AI assistant, sends an email, accepts a GitHub invitation, or connects an AI tool. The work becomes part of the lab's record only when the relevant issue, pull request, commit, or file is actually submitted to this repository.
+
+### The identifiers mean different things
+
+| Marker | What it identifies | Example / where to find it |
+|---|---|---|
+| **Project ID** | A research project or workstream that may contain multiple contributions | `PRJ-052` — illustrative format only; use only if that ID is assigned in the project's register |
+| **Contribution ID** | One specific research note, dataset, code change, review, or other submitted contribution | A unique entry such as `CON-2026-001`, assigned in the contribution log |
+| **GitHub issue number** | A discussion, question, or proposed task | `#12` in this repository |
+| **GitHub pull request number** | A proposed change submitted for review | `PR #9` |
+| **Commit SHA** | The exact Git change that records submitted content | The full or abbreviated hash shown in the commit |
+| **Contributor / AI attribution** | Who prepared, reviewed, or submitted the work | GitHub username plus a clearly disclosed AI tool/assistant, where applicable |
+| **Status and dates** | Where the contribution is in the workflow and when it was submitted/reviewed/merged | Proposed, in review, accepted/merged, declined, or superseded; use GitHub timestamps |
+
+**Important:** A project number is not a contribution number, and neither is a GitHub issue or pull-request number. For example, “Project 52” would identify a project only if the lab's project register actually assigns that identifier. It does not, by itself, prove that a contribution was uploaded. Do not invent, reuse, or infer project IDs. If no project register entry exists yet, mark the project ID as **not assigned** and ask for one to be created.
+
+### Minimum contribution-log entry
+
+When a contribution is submitted, its log entry should include:
+
+- Contribution ID and project ID (or **not assigned**).
+- Short title and one-sentence purpose.
+- Contributor's GitHub username and, when relevant, the AI tool/assistant used and the nature of its assistance.
+- Links to the related GitHub issue, pull request, commit, and submitted files.
+- Submission date and current review status.
+- Sources, data dates, assumptions, methods, limitations, and any requested follow-up.
+
+A useful convention is to keep the contribution log in the repository and link each entry to its underlying GitHub records. The log is an index, not a substitute for the actual research, code, review, or source files. Update it when the status changes; preserve the history rather than silently rewriting what happened.
+
+### How to verify whether an AI or contributor has submitted work
+
+Check the repository's [issues](https://github.com/ceriu5/fi-research-lab/issues), [pull requests](https://github.com/ceriu5/fi-research-lab/pulls), and [commit history](https://github.com/ceriu5/fi-research-lab/commits/main). Search by the contributor's confirmed GitHub username, inspect the author and timestamps, and open the linked files or changes. A contribution should be described as submitted only when a corresponding GitHub record exists. A pull request is still a proposal until reviewed and merged; an issue is a discussion/task record, not proof that its proposed work was completed.
+
+An AI assistant's display name (for example, “Wendy's AI”) is not necessarily its GitHub identity. To verify attribution, the contributor should provide the exact GitHub username or account used to submit the work and identify the AI tool/assistant in the contribution record. Do not attribute repository activity to an AI based only on a first name, an email reference, or an unverified claim. If the account or attribution is unknown, record it as **unverified** rather than guessing.
+
+### GitHub access is not AI access
+
+Accepting an email invitation gives the invited person access to the repository under the permissions shown by GitHub. It does **not** automatically connect, authorize, or grant repository access to that person's AI assistant. AI access requires a separate connection or authorization by the person, and its scope depends on the permissions displayed by GitHub and the AI provider. A connected AI does not automatically upload its conversations or create contribution records. The person must review and intentionally submit the specific work.
+
 ## Your first contribution
 
 - Pick a current research question and write a one-page evidence review.
