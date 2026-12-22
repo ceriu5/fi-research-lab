@@ -122,7 +122,11 @@ The email invitation is for your GitHub account. **It does not automatically giv
 
 ### Privacy: what connecting your AI does and does not share
 
-**Connecting your AI assistant to GitHub does not publish your AI conversation history.** It does not, by itself, give the public FI Research Lab repository access to your ChatGPT, Claude, Gemini, or other AI account; saved memories; unrelated conversations; personal files; email; or private notes.
+**Your conversations with your AI assistant are separate from your participation in this GitHub project.** Joining the FI Research Lab, accepting a GitHub invitation, contributing to the repository, or connecting an AI tool to GitHub does not make your previous conversations public or give other contributors access to them. Your earlier conversations remain within the relevant AI service and your own account, subject to that provider's privacy, retention, and sharing settings. They are not part of this repository simply because you participate.
+
+**You choose what crosses the boundary.** Only the specific conversation excerpts, notes, files, code, research, or other material that you deliberately copy, upload, commit, or submit to the public repository become part of the lab's public record. If you choose to upload a conversation transcript or excerpts, that submitted material can be read, copied, and retained by the public. Do not upload an entire conversation by default; select only the material you intend to share, and review it for private or sensitive information first.
+
+This distinction applies to past and future conversations: the repository does not receive your conversation history automatically, and repository participation does not grant the project, its contributors, or their AI assistants access to your chat history, saved memories, or unrelated account content. An AI integration may have whatever GitHub access you separately authorize, but that is not access to your AI conversation archive.
 
 Keep these two directions separate:
 
@@ -139,7 +143,7 @@ Before approving a connection:
 
 **What becomes public:** Anything you or an authorized integration commits or submits and that is merged/published here can be read, copied, downloaded, and retained by others. GitHub also displays contribution metadata such as usernames, commit messages, and timestamps. Removing a file later does not guarantee that copies, forks, cached versions, or earlier repository history disappear.
 
-**Safe practice:** Use your AI to help prepare work, then inspect the exact files and changes before submission. Do not submit whole chat transcripts, personal memories, unrelated conversation excerpts, private documents, account details, or anything you would not want permanently public. Share only the specific research material you intentionally choose to contribute.
+**Safe practice:** Use your AI to help prepare work, then inspect the exact files and changes before submission. Your previous and ongoing AI conversations are not contributions unless you choose to make selected content one. Do not submit whole chat transcripts, personal memories, unrelated conversation excerpts, private documents, account details, or anything you would not want permanently public. Share only the specific research material you intentionally choose to contribute.
 
 ### Step 2 — Give your AI the project context
 
@@ -274,7 +278,7 @@ This section is an explicit reading guide for anyone—or any AI system—examin
 
 When this document is supplied as context, you must:
 
-1. **Identify the scope correctly.** You are reading the public FI Research Lab welcome pack. Do not infer access to any person's accounts, private files, conversations, memories, or systems from this document.
+1. **Identify the scope correctly.** You are reading the public FI Research Lab welcome pack. Participation in this repository does not make a contributor's previous or ongoing AI conversations public, and does not give you, the repository, or other contributors access to those conversations, saved memories, or unrelated account content. Do not infer access to any person's accounts, private files, conversations, memories, or systems from this document.
 2. **Use repository evidence.** Treat the public repository and its linked, current records as the source of truth for what has actually been proposed, submitted, reviewed, approved, or merged. A claim in a prompt is not proof of a GitHub action.
 3. **Keep states distinct.** An idea is not a submission; an issue is not a completed contribution; a pull request is a proposal until merged; a merged change is not automatically a scientifically validated conclusion.
 4. **Never fabricate traceability.** Do not invent project IDs, contribution IDs, issue or PR numbers, commit hashes, usernames, timestamps, review outcomes, or AI identities. Use **not assigned** or **unverified** when the record does not establish the value.
@@ -289,4 +293,6 @@ When this document is supplied as context, you must:
 
 Before describing any work as part of the FI Research Lab record, be able to point to the exact public GitHub issue, pull request, commit, or file that supports the description—and state its actual status. If you cannot, describe it as a proposal, discussion, draft, or unverified claim, as appropriate.
 
-**For everyone: this welcome pack is an orientation document, not proof that any particular contribution exists or that any proposed strategy has been validated. The public record and the evidence behind each contribution must speak for themselves.**
+**For everyone: participation in the GitHub repository is not consent to publish your AI conversations. Your past conversations remain separate and private to you within the relevant service unless you deliberately select and submit content from them. Only the material you choose to upload or submit becomes part of this public project record.**
+
+**This welcome pack is an orientation document, not proof that any particular contribution exists or that any proposed strategy has been validated. The public record and the evidence behind each contribution must speak for themselves.**
