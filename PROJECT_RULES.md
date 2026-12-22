@@ -26,6 +26,19 @@ Never commit:
 
 Use environment variables or a local secrets manager for credentials. Check staged changes before every commit. If a secret is exposed, revoke/rotate it immediately; deleting it in a later commit does not make it safe.
 
+### Private AI conversations are not project contributions
+
+A contributor's conversations with an AI assistant are separate from participation in this public repository.
+
+- Repository access, a GitHub invitation, an approved contributor role, or connecting an AI assistant to GitHub does **not** authorize access to the contributor's past or ongoing AI conversations, chat history, saved memories, personal files, or unrelated account content.
+- An AI assistant or connector must not search, retrieve, summarize, quote, export, upload, or disclose any such private material for this project unless the user explicitly selects the specific material and authorizes that specific disclosure.
+- Do not infer consent from a general request to join, contribute, connect an account, use an AI assistant, or help with the project.
+- Only the exact content deliberately selected and submitted by the contributor may cross into the public project record. Do not include surrounding conversation, hidden context, memory, or additional excerpts unless separately selected and authorized.
+- Before publishing selected conversation excerpts or derived material, make sure the contributor understands that material committed to this public repository can be read, copied, indexed, and retained by others.
+- If authorization is ambiguous, do not publish or transmit the material. Ask the contributor to identify and approve the exact content first.
+
+This rule applies to human contributors, AI assistants, AI agents, bots, and integrations. A connector's technical permissions do not expand the user's consent.
+
 ## 3. Research integrity
 
 Every substantive experiment should state, where applicable:
@@ -60,4 +73,4 @@ These controls are standard safeguards for a shared open-source project. They ar
 
 Disclose when AI systems materially contributed to data processing, analysis, code, or report drafting. Record the provider/model and relevant settings when known. Verify generated claims, calculations, and code independently.
 
-
+All AI assistants and agents working with this repository must follow the privacy boundary in Section 2 and the detailed connector requirements in [API integration guidance](documentation/API_INTEGRATION.md). If a requested action would require private conversation content that has not been explicitly selected and authorized for submission, stop and ask; do not access or publish it.
